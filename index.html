@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitLife Pro — Transform Your Health Naturally</title>
+  <meta name="description" content="Premium health & wellness coaching. Personalized nutrition plans, expert coaching for weight loss, muscle building, PCOS & diabetes management. 10,000+ lives transformed.">
+  <meta name="keywords" content="health coaching, nutrition plans, weight loss, muscle building, PCOS management, diabetes management">
+  <meta property="og:title" content="FitLife Pro — Transform Your Health Naturally">
+  <meta property="og:description" content="Join 10,000+ clients who transformed their health with personalized coaching.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://fitlifepro.com">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"FitLife Pro","description":"Premium health and wellness coaching platform","url":"https://fitlifepro.com","telephone":"+91-9876543210","address":{"@type":"PostalAddress","streetAddress":"42 Wellness Avenue","addressLocality":"Mumbai","addressRegion":"Maharashtra","postalCode":"400001","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"2847"}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: { 50:'#ecfdf5',100:'#d1fae5',200:'#a7f3d0',300:'#6ee7b7',400:'#34d399',500:'#00d68f',600:'#00b377',700:'#008f5f',800:'#006b47',900:'#00472f' },
+            accent: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#4f6bf6',600:'#3366ff',700:'#2b52d9',800:'#233eb3',900:'#1b2a8c' },
+            surface: { 50:'#f8fafc',100:'#f1f5f9',200:'#e2e8f0',300:'#cbd5e1',400:'#94a3b8',500:'#64748b',600:'#475569',700:'#334155',800:'#1e293b',900:'#0f172a',950:'#080e1a' }
+          },
+          fontFamily: { display:['Outfit','sans-serif'], body:['DM Sans','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root { --primary:#00d68f; --accent:#3366ff; --transition:0.3s cubic-bezier(0.4,0,0.2,1); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'DM Sans',sans-serif; overflow-x:hidden; }
+    .font-display { font-family:'Outfit',sans-serif; }
+    .scroll-progress { position:fixed; top:0; left:0; height:3px; background:linear-gradient(90deg,var(--primary),var(--accent)); z-index:9999; transition:width 0.1s linear; }
+    .gradient-text { background:linear-gradient(135deg,#00d68f 0%,#3366ff 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+    .gradient-border { position:relative; }
+    .gradient-border::before { content:''; position:absolute; inset:0; border-radius:inherit; padding:2px; background:linear-gradient(135deg,#00d68f,#3366ff); -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0); mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0); -webkit-mask-composite:xor; mask-composite:exclude; opacity:0; transition:opacity var(--transition); }
+    .gradient-border:hover::before { opacity:1; }
+    .blob { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.3; animation:blobFloat 8s ease-in-out infinite alternate; pointer-events:none; }
+    .dark .blob { opacity:0.15; }
+    @keyframes blobFloat { 0%{transform:translate(0,0) scale(1)} 50%{transform:translate(30px,-20px) scale(1.1)} 100%{transform:translate(-20px,20px) scale(0.95)} }
+    @keyframes fadeInUp { from{opacity:0;transform:translateY(40px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes fadeInLeft { from{opacity:0;transform:translateX(-40px)} to{opacity:1;transform:translateX(0)} }
+    @keyframes fadeInRight { from{opacity:0;transform:translateX(40px)} to{opacity:1;transform:translateX(0)} }
+    @keyframes scaleIn { from{opacity:0;transform:scale(0.9)} to{opacity:1;transform:scale(1)} }
+    @keyframes slideDown { from{opacity:0;max-height:0} to{opacity:1;max-height:500px} }
+    @keyframes pulse-glow { 0%,100%{box-shadow:0 0 20px rgba(0,214,143,0.3)} 50%{box-shadow:0 0 40px rgba(0,214,143,0.6)} }
+    .animate-on-scroll { opacity:0; transform:translateY(40px); transition:opacity 0.7s ease,transform 0.7s ease; }
+    .animate-on-scroll.visible { opacity:1; transform:translateY(0); }
+    .animate-delay-1 { transition-delay:0.1s }
+    .animate-delay-2 { transition-delay:0.2s }
+    .animate-delay-3 { transition-delay:0.3s }
+    .animate-delay-4 { transition-delay:0.4s }
+    .animate-delay-5 { transition-delay:0.5s }
+    .card-hover { transition:transform var(--transition),box-shadow var(--transition); }
+    .card-hover:hover { transform:translateY(-6px); box-shadow:0 20px 60px rgba(0,0,0,0.1); }
+    .dark .card-hover:hover { box-shadow:0 20px 60px rgba(0,0,0,0.4); }
+    .btn-primary { background:linear-gradient(135deg,#00d68f,#00b377); color:#fff; transition:all var(--transition); position:relative; overflow:hidden; }
+    .btn-primary::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,#00b377,#008f5f); opacity:0; transition:opacity var(--transition); }
+    .btn-primary:hover::after { opacity:1; }
+    .btn-primary span { position:relative; z-index:1; }
+    .btn-secondary { border:2px solid #00d68f; color:#00d68f; transition:all var(--transition); }
+    .btn-secondary:hover { background:#00d68f; color:#fff; }
+    .dark .btn-secondary { color:#00d68f; border-color:#00d68f; }
+    .dark .btn-secondary:hover { background:#00d68f; color:#0f172a; }
+    .before-after-container { position:relative; overflow:hidden; cursor:col-resize; user-select:none; }
+    .before-after-container .before-img, .before-after-container .after-img { width:100%; height:100%; object-fit:cover; display:block; }
+    .before-after-container .before-img { position:absolute; top:0; left:0; clip-path:inset(0 50% 0 0); }
+    .before-after-container .slider-line { position:absolute; top:0; bottom:0; width:3px; background:#fff; left:50%; transform:translateX(-50%); z-index:2; pointer-events:none; }
+    .before-after-container .slider-handle { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:40px; height:40px; background:#fff; border-radius:50%; z-index:3; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 15px rgba(0,0,0,0.3); pointer-events:none; }
+    .nav-link { position:relative; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:2px; background:linear-gradient(90deg,#00d68f,#3366ff); transition:width var(--transition); }
+    .nav-link:hover::after, .nav-link.active::after { width:100%; }
+    .glass { background:rgba(255,255,255,0.8); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); }
+    .dark .glass { background:rgba(15,23,42,0.85); }
+    .toast { position:fixed; bottom:30px; right:30px; padding:16px 24px; border-radius:12px; z-index:10000; transform:translateX(120%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1); }
+    .toast.show { transform:translateX(0); }
+    .faq-content { max-height:0; overflow:hidden; transition:max-height 0.4s ease,padding 0.4s ease; }
+    .faq-content.open { max-height:500px; }
+    input:focus,textarea:focus,select:focus { outline:none; box-shadow:0 0 0 3px rgba(0,214,143,0.2); }
+    .whatsapp-float { position:fixed; bottom:24px; left:24px; z-index:9998; width:56px; height:56px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:28px; box-shadow:0 4px 20px rgba(37,211,102,0.4); transition:all var(--transition); animation:pulse-glow 2s infinite; }
+    .whatsapp-float:hover { transform:scale(1.1); }
+    @media(prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; } }
+    .mesh-bg { background-image:radial-gradient(at 20% 80%,rgba(0,214,143,0.08) 0,transparent 50%),radial-gradient(at 80% 20%,rgba(51,102,255,0.08) 0,transparent 50%),radial-gradient(at 50% 50%,rgba(0,214,143,0.04) 0,transparent 70%); }
+    .dark .mesh-bg { background-image:radial-gradient(at 20% 80%,rgba(0,214,143,0.05) 0,transparent 50%),radial-gradient(at 80% 20%,rgba(51,102,255,0.05) 0,transparent 50%); }
+    .stat-card { background:linear-gradient(135deg,rgba(0,214,143,0.05),rgba(51,102,255,0.05)); border:1px solid rgba(0,214,143,0.1); }
+    .dark .stat-card { background:linear-gradient(135deg,rgba(0,214,143,0.08),rgba(51,102,255,0.08)); border-color:rgba(0,214,143,0.15); }
+    ::-webkit-scrollbar { width:8px; }
+    ::-webkit-scrollbar-track { background:#f1f5f9; }
+    .dark ::-webkit-scrollbar-track { background:#1e293b; }
+    ::-webkit-scrollbar-thumb { background:linear-gradient(#00d68f,#3366ff); border-radius:4px; }
+    .modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); z-index:9999; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:opacity 0.3s ease; }
+    .modal-overlay.active { opacity:1; pointer-events:all; }
+    .modal-content { transform:scale(0.9) translateY(20px); transition:transform 0.3s ease; }
+    .modal-overlay.active .modal-content { transform:scale(1) translateY(0); }
+  </style>
+</head>
+<body class="bg-white dark:bg-surface-900 text-surface-900 dark:text-surface-100 font-body transition-colors duration-300">
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress" style="width:0%"></div>
+
+<!-- Toast Notification -->
+<div class="toast bg-primary-500 text-white font-medium rounded-xl shadow-2xl" id="toast">
+  <div class="flex items-center gap-3">
+    <i class="fa-solid fa-circle-check text-lg"></i>
+    <span id="toastMsg">Message sent successfully!</span>
+  </div>
+</div>
+
+<!-- Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
+  <nav class="glass border-b border-surface-200/50 dark:border-surface-700/50" role="navigation" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 group" aria-label="FitLife Pro Home">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center transition-transform group-hover:scale-110">
+            <i class="fa-solid fa-heart-pulse text-white text-sm"></i>
+          </div>
+          <span class="font-display font-bold text-xl tracking-tight">FitLife <span class="gradient-text">Pro</span></span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="#home" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white active" data-section="home">Home</a>
+          <a href="#about" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="about">About</a>
+          <a href="#programs" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="programs">Programs</a>
+          <a href="#stories" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="stories">Success Stories</a>
+          <a href="#blog" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="blog">Blog</a>
+          <a href="#faq" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="faq">FAQ</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-surface-600 dark:text-surface-300 hover:text-surface-900 dark:hover:text-white" data-section="contact">Contact</a>
+        </div>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-3">
+          <!-- Dark Mode Toggle -->
+          <button class="w-10 h-10 rounded-xl bg-surface-100 dark:bg-surface-800 flex items-center justify-center hover:bg-surface-200 dark:hover:bg-surface-700 transition-colors" id="darkToggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon text-surface-500 dark:hidden"></i>
+            <i class="fa-solid fa-sun text-yellow-400 hidden dark:inline"></i>
+          </button>
+          <!-- CTA Button Desktop -->
+          <button class="hidden sm:flex btn-primary px-5 py-2.5 rounded-xl text-sm font-semibold" onclick="openModal()">
+            <span>Book Free Consultation</span>
+          </button>
+          <!-- Mobile Menu Toggle -->
+          <button class="lg:hidden w-10 h-10 rounded-xl bg-surface-100 dark:bg-surface-800 flex items-center justify-center" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-surface-600 dark:text-surface-300" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="lg:hidden hidden border-t border-surface-200/50 dark:border-surface-700/50" id="mobileMenu">
+      <div class="px-4 py-4 space-y-1 bg-white dark:bg-surface-900">
+        <a href="#home" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">Home</a>
+        <a href="#about" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">About</a>
+        <a href="#programs" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">Programs</a>
+        <a href="#stories" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">Success Stories</a>
+        <a href="#blog" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">Blog</a>
+        <a href="#faq" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">FAQ</a>
+        <a href="#contact" class="block px-4 py-3 rounded-xl text-sm font-medium text-surface-600 dark:text-surface-300 hover:bg-surface-100 dark:hover:bg-surface-800 transition-colors" onclick="closeMobileMenu()">Contact</a>
+        <button class="w-full btn-primary px-5 py-3 rounded-xl text-sm font-semibold mt-2" onclick="openModal();closeMobileMenu()">
+          <span>Book Free Consultation</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ====== HERO SECTION ====== -->
+<section id="home" class="relative min-h-screen flex items-center mesh-bg pt-20 overflow-hidden">
+  <div class="blob w-96 h-96 bg-primary-400 top-20 -left-48" style="animation-delay:0s"></div>
+  <div class="blob w-80 h-80 bg-accent-400 bottom-20 right-0" style="animation-delay:2s"></div>
+  <div class="blob w-64 h-64 bg-primary-300 top-1/2 left-1/2" style="animation-delay:4s"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-0 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Left Content -->
+      <div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-50 dark:bg-primary-500/10 border border-primary-200 dark:border-primary-500/20 mb-6" style="animation:fadeInUp 0.6s ease both">
+          <span class="w-2 h-2 rounded-full bg-primary-500 animate-pulse"></span>
+          <span class="text-sm font-medium text-primary-700 dark:text-primary-400">Trusted by 10,000+ Clients</span>
+        </div>
+        <h1 class="font-display font-900 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] tracking-tight mb-6" style="animation:fadeInUp 0.7s ease 0.1s both">
+          Transform Your Health <span class="gradient-text">Naturally</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-surface-500 dark:text-surface-400 leading-relaxed mb-8 max-w-xl" style="animation:fadeInUp 0.7s ease 0.2s both">
+          Science-backed nutrition plans and expert coaching tailored to your body. Achieve lasting results — whether you want to lose weight, build muscle, or manage a health condition.
+        </p>
+        <div class="flex flex-wrap gap-4 mb-10" style="animation:fadeInUp 0.7s ease 0.3s both">
+          <button class="btn-primary px-8 py-4 rounded-2xl text-base font-semibold shadow-lg shadow-primary-500/25" onclick="openModal()">
+            <span class="flex items-center gap-2"><i class="fa-solid fa-calendar-check"></i> Book Free Consultation</span>
+          </button>
+          <a href="#programs" class="btn-secondary px-8 py-4 rounded-2xl text-base font-semibold flex items-center gap-2">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="flex items-center gap-6" style="animation:fadeInUp 0.7s ease 0.4s both">
+          <div class="flex -space-x-3">
+            <img src="https://picsum.photos/seed/face1/40/40.jpg" alt="Client" class="w-10 h-10 rounded-full border-2 border-white dark:border-surface-900 object-cover">
+            <img src="https://picsum.photos/seed/face2/40/40.jpg" alt="Client" class="w-10 h-10 rounded-full border-2 border-white dark:border-surface-900 object-cover">
+            <img src="https://picsum.photos/seed/face3/40/40.jpg" alt="Client" class="w-10 h-10 rounded-full border-2 border-white dark:border-surface-900 object-cover">
+            <img src="https://picsum.photos/seed/face4/40/40.jpg" alt="Client" class="w-10 h-10 rounded-full border-2 border-white dark:border-surface-900 object-cover">
+            <div class="w-10 h-10 rounded-full border-2 border-white dark:border-surface-900 bg-primary-500 flex items-center justify-center text-white text-xs font-bold">+9K</div>
+          </div>
+          <div>
+            <div class="flex gap-0.5 text-yellow-400 text-sm">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-xs text-surface-500 dark:text-surface-400 mt-0.5">4.9/5 from 2,847 reviews</p>
+          </div>
+        </div>
+      </div>
+      <!-- Right Visual -->
+      <div class="relative hidden lg:block" style="animation:fadeInRight 0.8s ease 0.3s both">
+        <div class="relative">
+          <div class="w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl shadow-primary-500/10">
+            <img src="https://picsum.photos/seed/fitlife-hero/600/750.jpg" alt="Healthy lifestyle transformation" class="w-full h-full object-cover">
+          </div>
+          <!-- Floating Card 1 -->
+          <div class="absolute -left-12 top-1/4 glass rounded-2xl p-4 shadow-xl border border-surface-200/50 dark:border-surface-700/50" style="animation:fadeInLeft 0.6s ease 0.6s both">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-xl bg-primary-100 dark:bg-primary-500/20 flex items-center justify-center">
+                <i class="fa-solid fa-weight-scale text-primary-600 dark:text-primary-400 text-lg"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-surface-900 dark:text-white">-12 kg in 90 Days</p>
+                <p class="text-xs text-surface-500">Average Result</p>
+              </div>
+            </div>
+          </div>
+          <!-- Floating Card 2 -->
+          <div class="absolute -right-8 bottom-1/4 glass rounded-2xl p-4 shadow-xl border border-surface-200/50 dark:border-surface-700/50" style="animation:fadeInRight 0.6s ease 0.8s both">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-xl bg-accent-100 dark:bg-accent-500/20 flex items-center justify-center">
+                <i class="fa-solid fa-award text-accent-600 dark:text-accent-400 text-lg"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-surface-900 dark:text-white">95% Success Rate</p>
+                <p class="text-xs text-surface-500">Proven Track Record</p>
+              </div>
+            </div>
+          </div>
+          <!-- Floating Card 3 -->
+          <div class="absolute right-8 -top-4 glass rounded-2xl p-3 shadow-xl border border-surface-200/50 dark:border-surface-700/50" style="animation:scaleIn 0.5s ease 1s both">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-500/20 flex items-center justify-center">
+                <i class="fa-solid fa-check text-green-600 dark:text-green-400 text-sm"></i>
+              </div>
+              <span class="text-xs font-semibold text-surface-700 dark:text-surface-200">Certified Nutritionists</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== STATS SECTION ====== -->
+<section class="py-16 relative -mt-8 z-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+      <div class="stat-card rounded-2xl p-6 text-center animate-on-scroll">
+        <p class="font-display font-800 text-3xl sm:text-4xl gradient-text counter" data-target="10000">0</p>
+        <p class="text-sm text-surface-500 dark:text-surface-400 mt-1 font-medium">Happy Clients</p>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center animate-on-scroll animate-delay-1">
+        <p class="font-display font-800 text-3xl sm:text-4xl gradient-text"><span class="counter" data-target="95">0</span>%</p>
+        <p class="text-sm text-surface-500 dark:text-surface-400 mt-1 font-medium">Success Rate</p>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center animate-on-scroll animate-delay-2">
+        <p class="font-display font-800 text-3xl sm:text-4xl gradient-text counter" data-target="50">0</p>
+        <p class="text-sm text-surface-500 dark:text-surface-400 mt-1 font-medium">Expert Coaches</p>
+      </div>
+      <div class="stat-card rounded-2xl p-6 text-center animate-on-scroll animate-delay-3">
+        <p class="font-display font-800 text-3xl sm:text-4xl gradient-text counter" data-target="8">0</p>
+        <p class="text-sm text-surface-500 dark:text-surface-400 mt-1 font-medium">Years of Excellence</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SERVICES OVERVIEW ====== -->
+<section class="py-20 mesh-bg" id="services">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">What We Offer</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Comprehensive Health Solutions</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">From weight management to chronic disease support, we provide end-to-end guidance for your wellness journey.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary-400 to-primary-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-fire-flame-curved text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">Weight Loss</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Sustainable fat loss through personalized calorie-deficit plans, without crash diets or extreme restrictions.</p>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll animate-delay-1">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-accent-400 to-accent-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-dumbbell text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">Muscle Building</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Lean muscle gain with optimized macro splits, progressive overload strategies, and recovery protocols.</p>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll animate-delay-2">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-400 to-rose-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-venus text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">PCOS Management</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Hormone-balancing nutrition, anti-inflammatory foods, and lifestyle modifications for PCOS reversal.</p>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll animate-delay-1">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-droplet text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">Diabetes Management</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Blood sugar control through low-glycemic eating, carb counting, and insulin sensitivity improvement.</p>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll animate-delay-2">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-cyan-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-bacteria text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">Gut Health</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Microbiome restoration with prebiotics, probiotics, and gut-healing protocols for better digestion.</p>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover gradient-border animate-on-scroll animate-delay-3">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-400 to-purple-600 flex items-center justify-center mb-5">
+          <i class="fa-solid fa-chart-line text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-3">Weight Gain</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Healthy weight gain with calorie-surplus plans, nutrient-dense meals, and strength training guidance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== HOW IT WORKS ====== -->
+<section class="py-20 bg-surface-50 dark:bg-surface-800/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-accent-50 dark:bg-accent-500/10 text-accent-600 dark:text-accent-400 text-sm font-semibold mb-4">Simple Process</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">How It Works</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Three simple steps to start your transformation journey.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8 relative">
+      <!-- Connecting Line -->
+      <div class="hidden md:block absolute top-16 left-[20%] right-[20%] h-0.5 bg-gradient-to-r from-primary-300 via-accent-400 to-primary-300 dark:from-primary-600 dark:via-accent-600 dark:to-primary-600"></div>
+      <div class="text-center relative animate-on-scroll">
+        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center mx-auto mb-6 text-white font-display font-bold text-xl relative z-10 shadow-lg shadow-primary-500/30">1</div>
+        <h3 class="font-display font-700 text-xl mb-3">Book Consultation</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Schedule a free call with our expert. Share your health goals, medical history, and lifestyle details.</p>
+      </div>
+      <div class="text-center relative animate-on-scroll animate-delay-2">
+        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center mx-auto mb-6 text-white font-display font-bold text-xl relative z-10 shadow-lg shadow-primary-500/30">2</div>
+        <h3 class="font-display font-700 text-xl mb-3">Get Your Custom Plan</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Receive a personalized nutrition and lifestyle plan crafted specifically for your body type and goals.</p>
+      </div>
+      <div class="text-center relative animate-on-scroll animate-delay-4">
+        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center mx-auto mb-6 text-white font-display font-bold text-xl relative z-10 shadow-lg shadow-primary-500/30">3</div>
+        <h3 class="font-display font-700 text-xl mb-3">Transform & Sustain</h3>
+        <p class="text-surface-500 dark:text-surface-400 text-sm leading-relaxed">Follow your plan with ongoing coach support, track progress, and achieve lasting health transformation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== ABOUT US ====== -->
+<section id="about" class="py-20 mesh-bg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="animate-on-scroll">
+        <div class="relative">
+          <img src="https://picsum.photos/seed/fitlife-about/600/500.jpg" alt="FitLife Pro team" class="rounded-3xl shadow-xl w-full object-cover aspect-[6/5]">
+          <div class="absolute -bottom-6 -right-6 bg-gradient-to-br from-primary-500 to-accent-600 rounded-2xl p-6 text-white shadow-xl">
+            <p class="font-display font-800 text-4xl">8+</p>
+            <p class="text-sm opacity-90">Years of Impact</p>
+          </div>
+        </div>
+      </div>
+      <div class="animate-on-scroll animate-delay-2">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">About FitLife Pro</span>
+        <h2 class="font-display font-800 text-3xl sm:text-4xl tracking-tight mb-6">We Believe Health Is Not a Destination — It Is a Lifestyle</h2>
+        <p class="text-surface-500 dark:text-surface-400 leading-relaxed mb-6">Founded in 2016, FitLife Pro was born from a simple idea: health coaching should be personal, science-driven, and accessible. We saw too many people fall prey to fad diets, misleading supplements, and one-size-fits-all programs that simply do not work.</p>
+        <p class="text-surface-500 dark:text-surface-400 leading-relaxed mb-8">Our team of 50+ certified nutritionists, dietitians, and fitness coaches work together to create holistic plans that address the root cause of health issues — not just the symptoms.</p>
+        <div class="grid grid-cols-2 gap-4 mb-8">
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-primary-100 dark:bg-primary-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa-solid fa-check text-primary-600 dark:text-primary-400 text-xs"></i>
+            </div>
+            <span class="text-sm font-medium">Evidence-Based Approach</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-primary-100 dark:bg-primary-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa-solid fa-check text-primary-600 dark:text-primary-400 text-xs"></i>
+            </div>
+            <span class="text-sm font-medium">No Fad Diets</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-primary-100 dark:bg-primary-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa-solid fa-check text-primary-600 dark:text-primary-400 text-xs"></i>
+            </div>
+            <span class="text-sm font-medium">1-on-1 Coaching</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-primary-100 dark:bg-primary-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa-solid fa-check text-primary-600 dark:text-primary-400 text-xs"></i>
+            </div>
+            <span class="text-sm font-medium">Sustainable Results</span>
+          </div>
+        </div>
+        <!-- Mission & Vision -->
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-surface-50 dark:bg-surface-800 rounded-xl p-5">
+            <h4 class="font-display font-700 text-sm uppercase tracking-wider text-primary-600 dark:text-primary-400 mb-2">Our Mission</h4>
+            <p class="text-sm text-surface-600 dark:text-surface-400">To make personalized health coaching accessible, affordable, and effective for everyone.</p>
+          </div>
+          <div class="bg-surface-50 dark:bg-surface-800 rounded-xl p-5">
+            <h4 class="font-display font-700 text-sm uppercase tracking-wider text-accent-600 dark:text-accent-400 mb-2">Our Vision</h4>
+            <p class="text-sm text-surface-600 dark:text-surface-400">A world where chronic lifestyle diseases are prevented through informed nutrition choices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Team Section -->
+    <div class="mt-20">
+      <h3 class="font-display font-800 text-2xl sm:text-3xl text-center mb-12 animate-on-scroll">Meet Our Expert Coaches</h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover animate-on-scroll text-center group">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://picsum.photos/seed/coach1/300/400.jpg" alt="Dr. Priya Sharma" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-display font-700">Dr. Priya Sharma</h4>
+            <p class="text-sm text-primary-600 dark:text-primary-400 font-medium">Lead Nutritionist</p>
+            <p class="text-xs text-surface-500 dark:text-surface-400 mt-1">PhD in Clinical Nutrition, 12 yrs exp</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover animate-on-scroll animate-delay-1 text-center group">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://picsum.photos/seed/coach2/300/400.jpg" alt="Rahul Mehta" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-display font-700">Rahul Mehta</h4>
+            <p class="text-sm text-accent-600 dark:text-accent-400 font-medium">Fitness Coach</p>
+            <p class="text-xs text-surface-500 dark:text-surface-400 mt-1">ACE Certified, Sports Nutrition Specialist</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover animate-on-scroll animate-delay-2 text-center group">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://picsum.photos/seed/coach3/300/400.jpg" alt="Dr. Anjali Reddy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-display font-700">Dr. Anjali Reddy</h4>
+            <p class="text-sm text-pink-600 dark:text-pink-400 font-medium">PCOS Specialist</p>
+            <p class="text-xs text-surface-500 dark:text-surface-400 mt-1">MD, Endocrinology, Hormone Health Expert</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover animate-on-scroll animate-delay-3 text-center group">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://picsum.photos/seed/coach4/300/400.jpg" alt="Vikram Singh" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-display font-700">Vikram Singh</h4>
+            <p class="text-sm text-amber-600 dark:text-amber-400 font-medium">Diabetes Educator</p>
+            <p class="text-xs text-surface-500 dark:text-surface-400 mt-1">CDE, Certified Diabetes Care Specialist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Certifications -->
+    <div class="mt-16 flex flex-wrap justify-center gap-8 opacity-60 dark:opacity-40 animate-on-scroll">
+      <div class="flex items-center gap-2 text-surface-600 dark:text-surface-400"><i class="fa-solid fa-certificate text-2xl"></i><span class="text-sm font-semibold">ISO 9001:2015</span></div>
+      <div class="flex items-center gap-2 text-surface-600 dark:text-surface-400"><i class="fa-solid fa-shield-halved text-2xl"></i><span class="text-sm font-semibold">FSSAI Certified</span></div>
+      <div class="flex items-center gap-2 text-surface-600 dark:text-surface-400"><i class="fa-solid fa-award text-2xl"></i><span class="text-sm font-semibold">IAO Accredited</span></div>
+      <div class="flex items-center gap-2 text-surface-600 dark:text-surface-400"><i class="fa-solid fa-star text-2xl"></i><span class="text-sm font-semibold">Best Wellness Brand 2024</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== PROGRAMS ====== -->
+<section id="programs" class="py-20 bg-surface-50 dark:bg-surface-800/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">Our Programs</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Choose Your Transformation Path</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Each program is scientifically designed, personally coached, and results-guaranteed.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="programsGrid">
+      <!-- Programs will be injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ====== BEFORE & AFTER ====== -->
+<section class="py-20 mesh-bg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-accent-50 dark:bg-accent-500/10 text-accent-600 dark:text-accent-400 text-sm font-semibold mb-4">Real Results</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Before & After Transformations</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Drag the slider to see real client transformations. No filters, no edits — just results.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="animate-on-scroll">
+        <div class="before-after-container rounded-2xl aspect-[4/3] shadow-xl" data-slider>
+          <img src="https://picsum.photos/seed/after1/600/450.jpg" alt="After transformation" class="after-img">
+          <img src="https://picsum.photos/seed/before1/600/450.jpg" alt="Before transformation" class="before-img">
+          <div class="slider-line"></div>
+          <div class="slider-handle"><i class="fa-solid fa-arrows-left-right text-surface-600 text-sm"></i></div>
+          <span class="absolute top-4 left-4 bg-black/60 text-white text-xs font-bold px-3 py-1 rounded-full z-10">BEFORE</span>
+          <span class="absolute top-4 right-4 bg-primary-500/90 text-white text-xs font-bold px-3 py-1 rounded-full z-10">AFTER</span>
+        </div>
+        <p class="text-center mt-4 font-display font-600">Ankit R. — Lost 18 kg in 4 months</p>
+      </div>
+      <div class="animate-on-scroll animate-delay-2">
+        <div class="before-after-container rounded-2xl aspect-[4/3] shadow-xl" data-slider>
+          <img src="https://picsum.photos/seed/after2/600/450.jpg" alt="After transformation" class="after-img">
+          <img src="https://picsum.photos/seed/before2/600/450.jpg" alt="Before transformation" class="before-img">
+          <div class="slider-line"></div>
+          <div class="slider-handle"><i class="fa-solid fa-arrows-left-right text-surface-600 text-sm"></i></div>
+          <span class="absolute top-4 left-4 bg-black/60 text-white text-xs font-bold px-3 py-1 rounded-full z-10">BEFORE</span>
+          <span class="absolute top-4 right-4 bg-primary-500/90 text-white text-xs font-bold px-3 py-1 rounded-full z-10">AFTER</span>
+        </div>
+        <p class="text-center mt-4 font-display font-600">Sneha K. — Reversed PCOS symptoms in 6 months</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SUCCESS STORIES ====== -->
+<section id="stories" class="py-20 bg-surface-50 dark:bg-surface-800/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">Success Stories</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">What Our Clients Say</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Real stories from real people who transformed their lives with FitLife Pro.</p>
+    </div>
+    <!-- Testimonial Cards -->
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover animate-on-scroll relative">
+        <div class="absolute -top-3 left-8 text-6xl font-display font-900 text-primary-200 dark:text-primary-800 leading-none">"</div>
+        <div class="flex gap-1 text-yellow-400 text-sm mb-4 mt-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-surface-600 dark:text-surface-300 text-sm leading-relaxed mb-6">I tried every diet out there and nothing worked long-term. FitLife Pro changed my entire relationship with food. I lost 15 kg without feeling deprived. My coach understood my lifestyle and created a plan I could actually follow.</p>
+        <div class="flex items-center gap-3">
+          <img src="https://picsum.photos/seed/client1/48/48.jpg" alt="Meera Patel" class="w-12 h-12 rounded-full object-cover">
+          <div>
+            <p class="font-display font-700 text-sm">Meera Patel</p>
+            <p class="text-xs text-surface-500">Lost 15 kg — Weight Loss Program</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover animate-on-scroll animate-delay-1 relative">
+        <div class="absolute -top-3 left-8 text-6xl font-display font-900 text-accent-200 dark:text-accent-800 leading-none">"</div>
+        <div class="flex gap-1 text-yellow-400 text-sm mb-4 mt-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-surface-600 dark:text-surface-300 text-sm leading-relaxed mb-6">As a diabetic, I thought my food choices were limited forever. The diabetes management program taught me how to enjoy meals while keeping my HbA1c in check. My doctor was genuinely surprised at my progress.</p>
+        <div class="flex items-center gap-3">
+          <img src="https://picsum.photos/seed/client2/48/48.jpg" alt="Rajesh Kumar" class="w-12 h-12 rounded-full object-cover">
+          <div>
+            <p class="font-display font-700 text-sm">Rajesh Kumar</p>
+            <p class="text-xs text-surface-500">HbA1c reduced — Diabetes Management</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 card-hover animate-on-scroll animate-delay-2 relative">
+        <div class="absolute -top-3 left-8 text-6xl font-display font-900 text-pink-200 dark:text-pink-800 leading-none">"</div>
+        <div class="flex gap-1 text-yellow-400 text-sm mb-4 mt-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-surface-600 dark:text-surface-300 text-sm leading-relaxed mb-6">PCOS made me feel helpless — irregular cycles, weight gain, acne. FitLife Pro's specialized program addressed my hormonal imbalances through food. Within 3 months, my cycles regulated and I felt like myself again.</p>
+        <div class="flex items-center gap-3">
+          <img src="https://picsum.photos/seed/client3/48/48.jpg" alt="Divya Nair" class="w-12 h-12 rounded-full object-cover">
+          <div>
+            <p class="font-display font-700 text-sm">Divya Nair</p>
+            <p class="text-xs text-surface-500">PCOS Reversed — PCOS Management</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Video Testimonial Placeholder -->
+    <div class="animate-on-scroll">
+      <div class="bg-surface-900 rounded-2xl aspect-video max-w-3xl mx-auto flex flex-col items-center justify-center text-white relative overflow-hidden group cursor-pointer" onclick="showToast('Video testimonials coming soon!')">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-900/40 to-accent-900/40"></div>
+        <img src="https://picsum.photos/seed/video-bg/800/450.jpg" alt="Video testimonials" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="relative z-10 text-center">
+          <div class="w-20 h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+          </div>
+          <p class="font-display font-700 text-xl">Watch Client Transformation Videos</p>
+          <p class="text-sm text-white/60 mt-1">Hear directly from people who changed their lives</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== BLOG ====== -->
+<section id="blog" class="py-20 mesh-bg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-accent-50 dark:bg-accent-500/10 text-accent-600 dark:text-accent-400 text-sm font-semibold mb-4">Knowledge Hub</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Latest from Our Blog</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Expert insights on nutrition, fitness, and healthy living.</p>
+    </div>
+    <!-- Search & Filter -->
+    <div class="flex flex-col sm:flex-row gap-4 mb-10 animate-on-scroll">
+      <div class="relative flex-1">
+        <i class="fa-solid fa-search absolute left-4 top-1/2 -translate-y-1/2 text-surface-400"></i>
+        <input type="text" id="blogSearch" placeholder="Search articles..." class="w-full pl-11 pr-4 py-3 rounded-xl bg-white dark:bg-surface-800 border border-surface-200 dark:border-surface-700 text-sm focus:border-primary-500 transition-colors" aria-label="Search blog articles">
+      </div>
+      <div class="flex gap-2 flex-wrap">
+        <button class="blog-filter active px-4 py-2.5 rounded-xl text-sm font-medium bg-primary-500 text-white transition-all" data-category="all">All</button>
+        <button class="blog-filter px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-surface-800 text-surface-600 dark:text-surface-300 border border-surface-200 dark:border-surface-700 hover:border-primary-500 transition-all" data-category="nutrition">Nutrition</button>
+        <button class="blog-filter px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-surface-800 text-surface-600 dark:text-surface-300 border border-surface-200 dark:border-surface-700 hover:border-primary-500 transition-all" data-category="fitness">Fitness</button>
+        <button class="blog-filter px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-surface-800 text-surface-600 dark:text-surface-300 border border-surface-200 dark:border-surface-700 hover:border-primary-500 transition-all" data-category="health">Health Tips</button>
+      </div>
+    </div>
+    <!-- Blog Grid -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="blogGrid">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ====== FAQ ====== -->
+<section id="faq" class="py-20 bg-surface-50 dark:bg-surface-800/50">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">Got Questions?</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Frequently Asked Questions</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Everything you need to know before starting your journey.</p>
+    </div>
+    <div class="space-y-3" id="faqContainer">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ====== NEWSLETTER ====== -->
+<section class="py-20 mesh-bg">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-on-scroll">
+    <div class="bg-gradient-to-br from-primary-500 to-accent-600 rounded-3xl p-10 sm:p-16 text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white rounded-full -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-48 h-48 bg-white rounded-full translate-y-1/2 -translate-x-1/2"></div>
+      </div>
+      <div class="relative z-10">
+        <h2 class="font-display font-800 text-3xl sm:text-4xl mb-4">Stay Updated on Your Health</h2>
+        <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">Get weekly nutrition tips, exclusive recipes, and early access to new programs — straight to your inbox.</p>
+        <form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto" onsubmit="handleNewsletter(event)">
+          <input type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-4 rounded-xl bg-white/20 backdrop-blur-sm border border-white/30 text-white placeholder-white/60 text-sm focus:bg-white/30 transition-colors" aria-label="Email for newsletter">
+          <button type="submit" class="px-8 py-4 bg-white text-primary-600 font-bold rounded-xl hover:bg-white/90 transition-colors text-sm whitespace-nowrap">Subscribe Now</button>
+        </form>
+        <p class="text-xs text-white/50 mt-4">No spam. Unsubscribe anytime. We respect your privacy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CONTACT ====== -->
+<section id="contact" class="py-20 bg-surface-50 dark:bg-surface-800/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 dark:bg-primary-500/10 text-primary-600 dark:text-primary-400 text-sm font-semibold mb-4">Get In Touch</span>
+      <h2 class="font-display font-800 text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Ready to Start Your Transformation?</h2>
+      <p class="text-surface-500 dark:text-surface-400 text-lg">Reach out to us and take the first step towards a healthier you.</p>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-12">
+      <!-- Contact Form -->
+      <div class="bg-white dark:bg-surface-800 rounded-2xl p-8 shadow-sm animate-on-scroll">
+        <form id="contactForm" onsubmit="handleContact(event)" novalidate>
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm font-medium mb-2" for="contactName">Full Name</label>
+              <input type="text" id="contactName" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="John Doe">
+              <p class="text-xs text-red-500 mt-1 hidden" data-error="contactName">Please enter your name</p>
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2" for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="+91 98765 43210">
+              <p class="text-xs text-red-500 mt-1 hidden" data-error="contactPhone">Please enter a valid phone number</p>
+            </div>
+          </div>
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-2" for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="john@example.com">
+            <p class="text-xs text-red-500 mt-1 hidden" data-error="contactEmail">Please enter a valid email</p>
+          </div>
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-2" for="contactProgram">Interested Program</label>
+            <select id="contactProgram" class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm">
+              <option value="">Select a program</option>
+              <option>Weight Loss Program</option>
+              <option>Weight Gain Program</option>
+              <option>Muscle Building Program</option>
+              <option>PCOS Management</option>
+              <option>Diabetes Management</option>
+              <option>Gut Health Program</option>
+              <option>Personalized Nutrition Plan</option>
+            </select>
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm font-medium mb-2" for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" rows="4" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm resize-none" placeholder="Tell us about your health goals..."></textarea>
+            <p class="text-xs text-red-500 mt-1 hidden" data-error="contactMessage">Please enter your message</p>
+          </div>
+          <button type="submit" class="w-full btn-primary px-6 py-4 rounded-xl text-base font-semibold">
+            <span class="flex items-center justify-center gap-2"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+          </button>
+        </form>
+      </div>
+      <!-- Contact Info -->
+      <div class="animate-on-scroll animate-delay-2">
+        <div class="space-y-6 mb-8">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary-50 dark:bg-primary-500/10 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-phone text-primary-600 dark:text-primary-400"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-700 mb-1">Call Us</h4>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">+91-98765-43210</p>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">Mon-Sat, 9 AM - 7 PM IST</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-accent-50 dark:bg-accent-500/10 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-envelope text-accent-600 dark:text-accent-400"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-700 mb-1">Email Us</h4>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">hello@fitlifepro.com</p>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">support@fitlifepro.com</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-green-50 dark:bg-green-500/10 flex items-center justify-center flex-shrink-0">
+              <i class="fa-brands fa-whatsapp text-green-600 dark:text-green-400 text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-700 mb-1">WhatsApp</h4>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">+91-98765-43210</p>
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="text-primary-600 dark:text-primary-400 text-sm font-medium hover:underline">Chat with us now</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-amber-50 dark:bg-amber-500/10 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-location-dot text-amber-600 dark:text-amber-400"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-700 mb-1">Visit Us</h4>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">42 Wellness Avenue, Bandra West</p>
+              <p class="text-surface-500 dark:text-surface-400 text-sm">Mumbai, Maharashtra 400050</p>
+            </div>
+          </div>
+        </div>
+        <!-- Map -->
+        <div class="rounded-2xl overflow-hidden h-56 shadow-sm border border-surface-200 dark:border-surface-700">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.0075!2d72.8311!3d19.0596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAzJzM0LjYiTiA3MsKwNDknNTIuMCJF!5e0!3m2!1sen!2sin!4v1" width="100%" height="100%" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="FitLife Pro location"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="bg-surface-900 dark:bg-surface-950 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center">
+            <i class="fa-solid fa-heart-pulse text-white text-sm"></i>
+          </div>
+          <span class="font-display font-bold text-xl">FitLife Pro</span>
+        </div>
+        <p class="text-surface-400 text-sm leading-relaxed mb-5">Transforming lives through personalized nutrition and lifestyle coaching since 2016.</p>
+        <div class="flex gap-3">
+          <a href="#" class="w-10 h-10 rounded-xl bg-surface-800 flex items-center justify-center hover:bg-primary-500 transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-surface-800 flex items-center justify-center hover:bg-primary-500 transition-colors" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-surface-800 flex items-center justify-center hover:bg-primary-500 transition-colors" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-surface-800 flex items-center justify-center hover:bg-primary-500 transition-colors" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-display font-700 mb-5">Programs</h4>
+        <ul class="space-y-3">
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Weight Loss</a></li>
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Muscle Building</a></li>
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">PCOS Management</a></li>
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Diabetes Management</a></li>
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Gut Health</a></li>
+          <li><a href="#programs" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Personalized Nutrition</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display font-700 mb-5">Company</h4>
+        <ul class="space-y-3">
+          <li><a href="#about" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">About Us</a></li>
+          <li><a href="#stories" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Success Stories</a></li>
+          <li><a href="#blog" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Blog</a></li>
+          <li><a href="#faq" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">FAQ</a></li>
+          <li><a href="#contact" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Contact</a></li>
+          <li><a href="#" class="text-surface-400 text-sm hover:text-primary-400 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display font-700 mb-5">Contact Info</h4>
+        <ul class="space-y-3">
+          <li class="flex items-center gap-2 text-surface-400 text-sm"><i class="fa-solid fa-phone text-primary-500 text-xs"></i> +91-98765-43210</li>
+          <li class="flex items-center gap-2 text-surface-400 text-sm"><i class="fa-solid fa-envelope text-primary-500 text-xs"></i> hello@fitlifepro.com</li>
+          <li class="flex items-start gap-2 text-surface-400 text-sm"><i class="fa-solid fa-location-dot text-primary-500 text-xs mt-1"></i> 42 Wellness Avenue, Bandra West, Mumbai 400050</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-surface-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-surface-500 text-sm">2024 FitLife Pro. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="#" class="text-surface-500 text-sm hover:text-primary-400 transition-colors">Terms of Service</a>
+        <a href="#" class="text-surface-500 text-sm hover:text-primary-400 transition-colors">Privacy Policy</a>
+        <a href="#" class="text-surface-500 text-sm hover:text-primary-400 transition-colors">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919876543210?text=Hi%20FitLife%20Pro%2C%20I%20want%20to%20know%20more%20about%20your%20programs." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ====== BOOKING MODAL ====== -->
+<div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-label="Book free consultation">
+  <div class="modal-content bg-white dark:bg-surface-800 rounded-3xl p-8 sm:p-10 w-full max-w-lg mx-4 max-h-[90vh] overflow-y-auto shadow-2xl">
+    <div class="flex justify-between items-center mb-6">
+      <div>
+        <h3 class="font-display font-800 text-2xl">Book Free Consultation</h3>
+        <p class="text-sm text-surface-500 dark:text-surface-400 mt-1">No obligations. No charges. Just a conversation.</p>
+      </div>
+      <button onclick="closeModal()" class="w-10 h-10 rounded-xl bg-surface-100 dark:bg-surface-700 flex items-center justify-center hover:bg-surface-200 dark:hover:bg-surface-600 transition-colors" aria-label="Close modal">
+        <i class="fa-solid fa-xmark text-surface-500"></i>
+      </button>
+    </div>
+    <form onsubmit="handleBooking(event)" novalidate>
+      <div class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium mb-2" for="bookName">Full Name</label>
+          <input type="text" id="bookName" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="Your full name">
+          <p class="text-xs text-red-500 mt-1 hidden" data-error="bookName">Please enter your name</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium mb-2" for="bookPhone">Phone</label>
+            <input type="tel" id="bookPhone" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="+91 98765 43210">
+            <p class="text-xs text-red-500 mt-1 hidden" data-error="bookPhone">Valid phone required</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2" for="bookEmail">Email</label>
+            <input type="email" id="bookEmail" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm" placeholder="you@email.com">
+            <p class="text-xs text-red-500 mt-1 hidden" data-error="bookEmail">Valid email required</p>
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2" for="bookGoal">Health Goal</label>
+          <select id="bookGoal" required class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm">
+            <option value="">Select your goal</option>
+            <option>Weight Loss</option>
+            <option>Weight Gain</option>
+            <option>Muscle Building</option>
+            <option>PCOS Management</option>
+            <option>Diabetes Management</option>
+            <option>Gut Health</option>
+            <option>General Wellness</option>
+          </select>
+          <p class="text-xs text-red-500 mt-1 hidden" data-error="bookGoal">Please select a goal</p>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2" for="bookTime">Preferred Time</label>
+          <select id="bookTime" class="w-full px-4 py-3 rounded-xl bg-surface-50 dark:bg-surface-700 border border-surface-200 dark:border-surface-600 text-sm">
+            <option value="">Select preferred time</option>
+            <option>9 AM - 11 AM</option>
+            <option>11 AM - 1 PM</option>
+            <option>2 PM - 4 PM</option>
+            <option>4 PM - 6 PM</option>
+            <option>6 PM - 8 PM</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="w-full btn-primary px-6 py-4 rounded-xl text-base font-semibold mt-6">
+        <span class="flex items-center justify-center gap-2"><i class="fa-solid fa-calendar-check"></i> Confirm Booking</span>
+      </button>
+      <p class="text-xs text-surface-400 text-center mt-3">We will call you within 30 minutes during business hours.</p>
+    </form>
+  </div>
+</div>
+
+<script>
+// ====== DATA ======
+const programsData = [
+  {
+    title:'Weight Loss Program', icon:'fa-fire-flame-curved', gradient:'from-orange-400 to-red-500',
+    duration:'90 Days', price:'Starting at 4,999/mo',
+    benefits:['Lose 8-15 kg sustainably','No crash diets or starvation','Improved energy and sleep','Reduced inches from problem areas'],
+    features:['Custom calorie-deficit meal plan','Weekly coach check-ins','Progress tracking dashboard','Recipe library access','Exercise guidelines'],
+    tag:'Most Popular'
+  },
+  {
+    title:'Weight Gain Program', icon:'fa-chart-line', gradient:'from-violet-400 to-purple-600',
+    duration:'120 Days', price:'Starting at 4,499/mo',
+    benefits:['Gain 5-10 kg of healthy mass','Build appetite naturally','Nutrient-dense meal strategies','No unhealthy junk food dependency'],
+    features:['Calorie-surplus meal plans','High-protein recipe guide','Strength training basics','Monthly body composition analysis','Supplement guidance'],
+    tag:''
+  },
+  {
+    title:'Muscle Building Program', icon:'fa-dumbbell', gradient:'from-blue-400 to-indigo-600',
+    duration:'180 Days', price:'Starting at 5,999/mo',
+    benefits:['Gain lean muscle mass','Optimized macro distribution','Faster recovery between sessions','Visible definition in 12 weeks'],
+    features:['Macro-precise nutrition plan','Periodized training guidance','Supplement stack recommendations','Bi-weekly photo check-ins','Performance metrics tracking'],
+    tag:'Advanced'
+  },
+  {
+    title:'PCOS Management', icon:'fa-venus', gradient:'from-pink-400 to-rose-600',
+    duration:'6 Months', price:'Starting at 5,499/mo',
+    benefits:['Regulated menstrual cycles','Reduced acne and hair fall','Improved insulin sensitivity','Sustainable weight management'],
+    features:['Anti-inflammatory meal plans','Hormone-balancing food guide','Stress and sleep protocols','Lab result interpretation','Monthly doctor coordination'],
+    tag:'Specialized'
+  },
+  {
+    title:'Diabetes Management', icon:'fa-droplet', gradient:'from-amber-400 to-orange-600',
+    duration:'6 Months', price:'Starting at 4,999/mo',
+    benefits:['Lower HbA1c levels','Better blood sugar control','Reduced medication dependency','Improved energy and circulation'],
+    features:['Low-glycemic meal planning','Carb counting education','Blood sugar logging system','Medication-meal timing guide','Quarterly lab review'],
+    tag:'Medical'
+  },
+  {
+    title:'Gut Health Program', icon:'fa-bacteria', gradient:'from-teal-400 to-cyan-600',
+    duration:'90 Days', price:'Starting at 4,499/mo',
+    benefits:['Reduced bloating and gas','Better nutrient absorption','Regular bowel movements','Stronger immunity'],
+    features:['Microbiome-friendly meal plan','Probiotic and prebiotic guide','Elimination diet protocol','Food reintroduction schedule','Gut-healing recipe collection'],
+    tag:''
+  },
+  {
+    title:'Personalized Nutrition Plan', icon:'fa-utensils', gradient:'from-primary-400 to-primary-600',
+    duration:'30 Days', price:'Starting at 2,999',
+    benefits:['Tailored to your body and goals','Fits your food preferences','Practical and sustainable','One-time comprehensive plan'],
+    features:['Detailed calorie and macro plan','Meal timing schedule','Substitute food options','Eating out guide','30-day meal calendar'],
+    tag:'Starter'
+  }
+];
+
+const blogData = [
+  { title:'10 High-Protein Indian Breakfasts for Weight Loss', category:'nutrition', image:'blog1', date:'Dec 15, 2024', readTime:'5 min read', excerpt:'Start your day with these delicious, protein-packed Indian breakfasts that keep you full and support your fat loss goals.' },
+  { title:'Why Your Gut Health Determines Your Weight', category:'health', image:'blog2', date:'Dec 10, 2024', readTime:'7 min read', excerpt:'The gut microbiome plays a crucial role in metabolism, appetite regulation, and fat storage. Here is what science says.' },
+  { title:'Progressive Overload: The Only Muscle Building Principle You Need', category:'fitness', image:'blog3', date:'Dec 5, 2024', readTime:'6 min read', excerpt:'Forget complicated training splits. Master progressive overload and watch your muscles grow consistently.' },
+  { title:'PCOS Diet: Foods to Eat and Avoid for Hormonal Balance', category:'nutrition', image:'blog4', date:'Nov 28, 2024', readTime:'8 min read', excerpt:'A comprehensive guide to managing PCOS symptoms through strategic food choices backed by clinical research.' },
+  { title:'5 Mobility Exercises Everyone Should Do Daily', category:'fitness', image:'blog5', date:'Nov 22, 2024', readTime:'4 min read', excerpt:'Improve your joint health, reduce pain, and move better with these simple daily mobility drills.' },
+  { title:'How Stress Sabotages Your Weight Loss Efforts', category:'health', image:'blog6', date:'Nov 18, 2024', readTime:'6 min read', excerpt:'Cortisol, emotional eating, and disrupted sleep — understanding the stress-weight connection is key to results.' }
+];
+
+const faqData = [
+  { q:'How is FitLife Pro different from other diet plans?', a:'Unlike generic diet apps or cookie-cutter meal plans, every FitLife Pro program is built from scratch based on your medical history, blood reports, food preferences, lifestyle, and specific goals. You get a dedicated coach who tracks your progress weekly and adjusts your plan in real-time. This is not a PDF plan — it is a live coaching experience.' },
+  { q:'Do I need to eat only salads and boiled food?', a:'Absolutely not. We believe in sustainable eating, not punishment. Your plan will include your favorite foods in smart portions, traditional Indian meals, restaurant eating guides, and even dessert options. The goal is to build a healthy relationship with food, not restrict it.' },
+  { q:'How quickly will I see results?', a:'Most clients notice changes in energy, sleep, and digestion within the first 2 weeks. Visible weight loss typically starts from week 3-4. By the end of 90 days, our average client loses 8-12 kg. However, we focus on fat loss and body composition, not just the scale number.' },
+  { q:'Is this safe for people with medical conditions?', a:'Yes. Our programs for PCOS, diabetes, and gut health are designed in collaboration with medical professionals. We review your latest blood reports and, with your consent, coordinate with your treating physician to ensure complete safety.' },
+  { q:'What if the plan does not work for me?', a:'We have a 95% success rate because we customize aggressively and adjust frequently. However, if you follow the plan for 30 days and do not see any measurable improvement, we offer a full refund — no questions asked. That is how confident we are.' },
+  { q:'Can I follow the plan while traveling or eating out?', a:'Yes. Every plan includes an extensive eating-out guide with smart choices for restaurants, travel food options, and substitution lists. Your coach will also help you navigate specific situations like weddings, vacations, or work trips.' },
+  { q:'Do I need to exercise along with the nutrition plan?', a:'Exercise is recommended for optimal results but is not mandatory for weight loss. Our nutrition plans are designed to deliver results independently. However, we do provide basic exercise guidelines and can connect you with our fitness coaches if you want to add training.' },
+  { q:'How does the coaching support work?', a:'You get weekly 1-on-1 video or phone calls with your assigned coach, plus unlimited WhatsApp support for daily queries. Your coach tracks your food logs, weight trends, and body measurements, making plan adjustments as needed. Think of them as your accountability partner.' }
+];
+
+// ====== RENDER FUNCTIONS ======
+function renderPrograms() {
+  const grid = document.getElementById('programsGrid');
+  grid.innerHTML = programsData.map((p, i) => `
+    <div class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover gradient-border animate-on-scroll ${i>2?'animate-delay-'+(i-2):''}" data-program="${p.title}">
+      <div class="p-7">
+        ${p.tag ? `<span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r ${p.gradient} text-white text-xs font-bold mb-4">${p.tag}</span>` : '<div class="mb-4 h-6"></div>'}
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br ${p.gradient} flex items-center justify-center mb-4">
+          <i class="fa-solid ${p.icon} text-white text-lg"></i>
+        </div>
+        <h3 class="font-display font-700 text-xl mb-1">${p.title}</h3>
+        <div class="flex items-center gap-3 text-xs text-surface-500 dark:text-surface-400 mb-4">
+          <span class="flex items-center gap-1"><i class="fa-regular fa-clock"></i> ${p.duration}</span>
+          <span class="flex items-center gap-1"><i class="fa-solid fa-indian-rupee-sign"></i> ${p.price}</span>
+        </div>
+        <div class="mb-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-surface-400 dark:text-surface-500 mb-2">Key Benefits</p>
+          <ul class="space-y-1.5">
+            ${p.benefits.map(b => `<li class="flex items-start gap-2 text-sm text-surface-600 dark:text-surface-300"><i class="fa-solid fa-check text-primary-500 text-xs mt-1 flex-shrink-0"></i>${b}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="mb-5">
+          <p class="text-xs font-bold uppercase tracking-wider text-surface-400 dark:text-surface-500 mb-2">What Is Included</p>
+          <ul class="space-y-1.5">
+            ${p.features.map(f => `<li class="flex items-start gap-2 text-sm text-surface-500 dark:text-surface-400"><i class="fa-solid fa-circle text-[4px] mt-2 flex-shrink-0 text-surface-300 dark:text-surface-600"></i>${f}</li>`).join('')}
+          </ul>
+        </div>
+        <button class="w-full btn-primary px-5 py-3 rounded-xl text-sm font-semibold" onclick="openModal()">
+          <span>Enroll Now</span>
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderBlog(filter = 'all', search = '') {
+  const grid = document.getElementById('blogGrid');
+  const filtered = blogData.filter(b => {
+    const matchCat = filter === 'all' || b.category === filter;
+    const matchSearch = !search || b.title.toLowerCase().includes(search.toLowerCase()) || b.excerpt.toLowerCase().includes(search.toLowerCase());
+    return matchCat && matchSearch;
+  });
+  if (filtered.length === 0) {
+    grid.innerHTML = '<div class="col-span-full text-center py-16"><p class="text-surface-400 text-lg">No articles found matching your search.</p></div>';
+    return;
+  }
+  grid.innerHTML = filtered.map(b => `
+    <article class="bg-white dark:bg-surface-800 rounded-2xl overflow-hidden card-hover group cursor-pointer" onclick="showToast('Full article coming soon!')">
+      <div class="aspect-[16/10] overflow-hidden relative">
+        <img src="https://picsum.photos/seed/${b.image}/400/250.jpg" alt="${b.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 dark:bg-surface-800/90 text-xs font-semibold capitalize">${b.category}</span>
+      </div>
+      <div class="p-6">
+        <div class="flex items-center gap-3 text-xs text-surface-400 mb-3">
+          <span>${b.date}</span>
+          <span class="w-1 h-1 rounded-full bg-surface-300"></span>
+          <span>${b.readTime}</span>
+        </div>
+        <h3 class="font-display font-700 text-lg mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors leading-snug">${b.title}</h3>
+        <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed line-clamp-2">${b.excerpt}</p>
+        <div class="mt-4 text-primary-600 dark:text-primary-400 text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+          Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+        </div>
+      </div>
+    </article>
+  `).join('');
+}
+
+function renderFAQ() {
+  const container = document.getElementById('faqContainer');
+  container.innerHTML = faqData.map((f, i) => `
+    <div class="bg-white dark:bg-surface-800 rounded-xl overflow-hidden animate-on-scroll ${i>3?'animate-delay-'+(i-3):''}">
+      <button class="w-full flex items-center justify-between p-5 text-left faq-toggle" aria-expanded="false" aria-controls="faq-${i}">
+        <span class="font-display font-600 text-sm sm:text-base pr-4">${f.q}</span>
+        <i class="fa-solid fa-plus text-primary-500 text-sm flex-shrink-0 faq-icon transition-transform duration-300"></i>
+      </button>
+      <div class="faq-content px-5 pb-0" id="faq-${i}" role="region">
+        <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed pb-5">${f.a}</p>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ====== DARK MODE ======
+function initDarkMode() {
+  const saved = localStorage.getItem('darkMode');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  if (saved === 'true' || (!saved && prefersDark)) {
+    document.documentElement.classList.add('dark');
+  }
+}
+initDarkMode();
+
+document.getElementById('darkToggle').addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+});
+
+// ====== MOBILE MENU ======
+const mobileToggle = document.getElementById('mobileToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+const menuIcon = document.getElementById('menuIcon');
+
+mobileToggle.addEventListener('click', () => {
+  const isOpen = !mobileMenu.classList.contains('hidden');
+  mobileMenu.classList.toggle('hidden');
+  menuIcon.className = isOpen ? 'fa-solid fa-bars text-surface-600 dark:text-surface-300' : 'fa-solid fa-xmark text-surface-600 dark:text-surface-300';
+  mobileToggle.setAttribute('aria-expanded', !isOpen);
+});
+
+function closeMobileMenu() {
+  mobileMenu.classList.add('hidden');
+  menuIcon.className = 'fa-solid fa-bars text-surface-600 dark:text-surface-300';
+  mobileToggle.setAttribute('aria-expanded', 'false');
+}
+
+// ====== SCROLL PROGRESS ======
+window.addEventListener('scroll', () => {
+  const scrollTop = document.documentElement.scrollTop;
+  const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  const progress = (scrollTop / scrollHeight) * 100;
+  document.getElementById('scrollProgress').style.width = progress + '%';
+});
+
+// ====== ACTIVE NAV LINK ======
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link[data-section]');
+
+function updateActiveNav() {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 120;
+    if (window.scrollY >= sectionTop) current = section.getAttribute('id');
+  });
+  navLinks.forEach(link => {
+    link.classList.toggle('active', link.dataset.section === current);
+  });
+}
+window.addEventListener('scroll', updateActiveNav);
+
+// ====== INTERSECTION OBSERVER (Scroll Animations) ======
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      // Animate counters
+      entry.target.querySelectorAll('.counter').forEach(animateCounter);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+
+function observeAll() {
+  document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+}
+
+// ====== ANIMATED COUNTERS ======
+const animatedCounters = new Set();
+function animateCounter(el) {
+  if (animatedCounters.has(el)) return;
+  animatedCounters.add(el);
+  const target = parseInt(el.dataset.target);
+  const duration = 2000;
+  const start = performance.now();
+  function update(now) {
+    const elapsed = now - start;
+    const progress = Math.min(elapsed / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+    const current = Math.round(eased * target);
+    el.textContent = current.toLocaleString() + (target >= 1000 ? '+' : target === 95 ? '' : '+');
+    if (progress < 1) requestAnimationFrame(update);
+  }
+  requestAnimationFrame(update);
+}
+
+// ====== FAQ ACCORDION ======
+document.addEventListener('click', (e) => {
+  const toggle = e.target.closest('.faq-toggle');
+  if (!toggle) return;
+  const content = toggle.nextElementSibling;
+  const icon = toggle.querySelector('.faq-icon');
+  const isOpen = content.classList.contains('open');
+
+  // Close all others
+  document.querySelectorAll('.faq-content.open').forEach(c => {
+    c.classList.remove('open');
+    c.previousElementSibling.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+    c.previousElementSibling.setAttribute('aria-expanded', 'false');
+  });
+
+  if (!isOpen) {
+    content.classList.add('open');
+    icon.style.transform = 'rotate(45deg)';
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+});
+
+// ====== BLOG FILTERS ======
+document.querySelectorAll('.blog-filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.blog-filter').forEach(b => {
+      b.classList.remove('bg-primary-500', 'text-white');
+      b.classList.add('bg-white', 'dark:bg-surface-800', 'text-surface-600', 'dark:text-surface-300', 'border', 'border-surface-200', 'dark:border-surface-700');
+    });
+    btn.classList.remove('bg-white', 'dark:bg-surface-800', 'text-surface-600', 'dark:text-surface-300', 'border', 'border-surface-200', 'dark:border-surface-700');
+    btn.classList.add('bg-primary-500', 'text-white');
+    renderBlog(btn.dataset.category, document.getElementById('blogSearch').value);
+  });
+});
+
+document.getElementById('blogSearch').addEventListener('input', (e) => {
+  const activeFilter = document.querySelector('.blog-filter.bg-primary-500');
+  renderBlog(activeFilter ? activeFilter.dataset.category : 'all', e.target.value);
+});
+
+// ====== BEFORE/AFTER SLIDER ======
+document.querySelectorAll('[data-slider]').forEach(container => {
+  let isDragging = false;
+  const beforeImg = container.querySelector('.before-img');
+  const line = container.querySelector('.slider-line');
+  const handle = container.querySelector('.slider-handle');
+
+  function updateSlider(x) {
+    const rect = container.getBoundingClientRect();
+    let percent = ((x - rect.left) / rect.width) * 100;
+    percent = Math.max(5, Math.min(95, percent));
+    beforeImg.style.clipPath = `inset(0 ${100 - percent}% 0 0)`;
+    line.style.left = percent + '%';
+    handle.style.left = percent + '%';
+  }
+
+  container.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
+  container.addEventListener('touchstart', (e) => { isDragging = true; updateSlider(e.touches[0].clientX); }, { passive: true });
+  window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+  window.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); }, { passive: true });
+  window.addEventListener('mouseup', () => isDragging = false);
+  window.addEventListener('touchend', () => isDragging = false);
+});
+
+// ====== MODAL ======
+function openModal() {
+  document.getElementById('bookingModal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('bookingModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+document.getElementById('bookingModal').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+
+// ====== TOAST ======
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+// ====== FORM VALIDATION ======
+function validateField(id, condition) {
+  const errorEl = document.querySelector(`[data-error="${id}"]`);
+  if (!condition) {
+    if (errorEl) errorEl.classList.remove('hidden');
+    return false;
+  }
+  if (errorEl) errorEl.classList.add('hidden');
+  return true;
+}
+
+function handleContact(e) {
+  e.preventDefault();
+  const name = document.getElementById('contactName').value.trim();
+  const phone = document.getElementById('contactPhone').value.trim();
+  const email = document.getElementById('contactEmail').value.trim();
+  const message = document.getElementById('contactMessage').value.trim();
+
+  let valid = true;
+  valid = validateField('contactName', name.length >= 2) && valid;
+  valid = validateField('contactPhone', /^[\d\s\+\-]{10,15}$/.test(phone)) && valid;
+  valid = validateField('contactEmail', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) && valid;
+  valid = validateField('contactMessage', message.length >= 10) && valid;
+
+  if (valid) {
+    showToast('Message sent successfully! We will get back to you soon.');
+    e.target.reset();
+  }
+}
+
+function handleBooking(e) {
+  e.preventDefault();
+  const name = document.getElementById('bookName').value.trim();
+  const phone = document.getElementById('bookPhone').value.trim();
+  const email = document.getElementById('bookEmail').value.trim();
+  const goal = document.getElementById('bookGoal').value;
+
+  let valid = true;
+  valid = validateField('bookName', name.length >= 2) && valid;
+  valid = validateField('bookPhone', /^[\d\s\+\-]{10,15}$/.test(phone)) && valid;
+  valid = validateField('bookEmail', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) && valid;
+  valid = validateField('bookGoal', goal !== '') && valid;
+
+  if (valid) {
+    closeModal();
+    showToast('Consultation booked! Our team will call you shortly.');
+    e.target.reset();
+  }
+}
+
+function handleNewsletter(e) {
+  e.preventDefault();
+  const input = e.target.querySelector('input');
+  if (input.value && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value)) {
+    showToast('Welcome to the FitLife Pro family! Check your inbox.');
+    input.value = '';
+  } else {
+    showToast('Please enter a valid email address.');
+  }
+}
+
+// ====== NAVBAR SHADOW ON SCROLL ======
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 20) {
+    navbar.querySelector('nav').classList.add('shadow-lg', 'shadow-surface-900/5', 'dark:shadow-surface-900/30');
+  } else {
+    navbar.querySelector('nav').classList.remove('shadow-lg', 'shadow-surface-900/5', 'dark:shadow-surface-900/30');
+  }
+});
+
+// ====== INIT ======
+renderPrograms();
+renderBlog();
+renderFAQ();
+// Observe after render
+requestAnimationFrame(() => {
+  observeAll();
+});
+</script>
+</body>
+</html>
